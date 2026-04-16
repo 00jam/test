@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wan-derful Life | 犬の可愛さを届けるサイト</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+            background-color: #fff9f0;
+        }
+        .hero-pattern {
+            background-color: #fff9f0;
+            background-image: radial-gradient(#ffdfba 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-orange-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i data-lucide="dog" class="text-orange-500 w-8 h-8"></i>
+                <span class="text-2xl font-bold text-orange-600">Wan-derful</span>
+            </div>
+            <nav class="hidden md:flex gap-8 font-medium">
+                <a href="#about" class="hover:text-orange-500 transition">魅力</a>
+                <a href="#gallery" class="hover:text-orange-500 transition">ギャラリー</a>
+                <a href="#types" class="hover:text-orange-500 transition">犬種</a>
+                <a href="#contact" class="hover:text-orange-500 transition">お便り</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern pt-32 pb-20 px-6">
+        <div class="container mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    世界で一番の<br><span class="text-orange-500 text-5xl md:text-7xl">「可愛い」</span>をあなたに。
+                </h1>
+                <p class="text-lg text-gray-600 mb-8">
+                    しっぽを振る姿、つぶらな瞳、温かい体温。<br>
+                    犬たちがくれる無償の愛と癒やしを、このサイトに集めました。
+                </p>
+                <button class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-10 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    癒やされる準備はいい？
+                </button>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-orange-200 rounded-full animate-float opacity-50"></div>
+                    <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&q=80&w=800" 
+                         alt="可愛い犬のメイン画像" 
+                         class="rounded-3xl shadow-2xl w-full max-w-md relative z-10 border-8 border-white">
+                    <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-yellow-200 rounded-full animate-float delay-700 opacity-50"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appeal Points -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 underline decoration-orange-300 decoration-8 underline-offset-8">
+                なぜ犬はこんなに可愛いの？
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="p-8 bg-orange-50 rounded-2xl text-center card-hover">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i data-lucide="heart" class="text-pink-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">無償の愛</h3>
+                    <p class="text-gray-600">あなたがどんな時でも、全力で喜んで迎えてくれる。その姿に心が洗われます。</p>
+                </div>
+                <div class="p-8 bg-yellow-50 rounded-2xl text-center card-hover">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i data-lucide="sparkles" class="text-yellow-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">表情の豊かさ</h3>
+                    <p class="text-gray-600">小首をかしげたり、上目遣いで見つめたり。言葉はなくても気持ちが伝わります。</p>
+                </div>
+                <div class="p-8 bg-blue-50 rounded-2xl text-center card-hover">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i data-lucide="smile" class="text-blue-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">癒やしの魔法</h3>
+                    <p class="text-gray-600">ふわふわの毛並みをなでるだけで、ストレスが溶けていく不思議な力を持っています。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery" class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12">最高のスマイル・ギャラリー</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&q=80&w=400" class="rounded-xl hover:opacity-90 cursor-pointer transition object-cover h-64 w-full" alt="犬1">
+                <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=400" class="rounded-xl hover:opacity-90 cursor-pointer transition object-cover h-64 w-full" alt="犬2">
+                <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=400" class="rounded-xl hover:opacity-90 cursor-pointer transition object-cover h-64 w-full" alt="犬3">
+                <img src="https://images.unsplash.com/photo-1591160674255-fc33ba5ad9ed?auto=format&fit=crop&q=80&w=400" class="rounded-xl hover:opacity-90 cursor-pointer transition object-cover h-64 w-full" alt="犬4">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-orange-600 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center gap-4 mb-6">
+                <i data-lucide="instagram" class="w-6 h-6 cursor-pointer hover:text-orange-200"></i>
+                <i data-lucide="twitter" class="w-6 h-6 cursor-pointer hover:text-orange-200"></i>
+                <i data-lucide="facebook" class="w-6 h-6 cursor-pointer hover:text-orange-200"></i>
+            </div>
+            <p class="mb-4">すべてのワンちゃんに幸せな毎日を。</p>
+            <p class="text-sm text-orange-200">&copy; 2024 Wan-derful Life. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lucideアイコンの初期化
+        lucide.createIcons();
+    </script>
+</body>
+</html>
